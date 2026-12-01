@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102b2b">
+  <meta name="description" content="Vital Code 2.0: respiración, relajación y herramientas breves de orientación emocional.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Vital Code 2.0</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-btn" id="statsBtn" aria-label="Estadísticas" title="Estadísticas">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h17M8 16v-5m5 5V7m5 9V3"/></svg>
+      </button>
+      <div class="brand"><span class="brand-mark">VC</span><span>VITAL CODE <b>2.0</b></span></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Configuración" title="Configuración">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/><path d="m19.4 15 .1.1a1.8 1.8 0 0 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 0 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 1 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3H3.7a1.8 1.8 0 0 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 1 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 0 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 0 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 0 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/></svg>
+      </button>
+    </header>
+
+    <main>
+      <section id="home" class="screen active">
+        <div class="hero">
+          <div class="eyebrow">BIENESTAR · ORIENTACIÓN · AUTOCONTROL</div>
+          <h1>Bienestar</h1>
+          <p>Respiración y relajación guiadas para gestionar el estrés, recuperar la calma y fortalecer el equilibrio personal.</p>
+        </div>
+        <div class="main-actions">
+          <button class="feature-card primary" data-page="breathing">
+            <span class="feature-icon">◌</span><span class="feature-title">Ejercicios de respiración y relajación</span><span class="feature-sub">Series guiadas · Temporizadores</span><span class="arrow">↗</span>
+          </button>
+          <button class="feature-card" data-page="information">
+            <span class="feature-icon">ⓘ</span><span class="feature-title">Información</span><span class="feature-sub">Conoce las técnicas y por qué funcionan</span><span class="arrow">↗</span>
+          </button>
+          <button class="feature-card" data-page="orientation">
+            <span class="feature-icon">✧</span><span class="feature-title">Orientación y estabilización emocional</span><span class="feature-sub">Herramientas para ansiedad, angustia y sobrecarga académica</span><span class="arrow">↗</span>
+          </button>
+          <button class="feature-card" data-page="feelings">
+            <span class="feature-icon">♡</span><span class="feature-title">¿Cómo te sientes?</span><span class="feature-sub">En desarrollo</span><span class="arrow">↗</span>
+          </button>
+          <button class="feature-card" data-page="resources">
+            <span class="feature-icon">＋</span><span class="feature-title">Contactos y recursos de ayuda</span><span class="feature-sub">En desarrollo</span><span class="arrow">↗</span>
+          </button>
+        </div>
+        <p class="footnote">Un ejercicio de respiración no sustituye atención médica o psicológica.</p>
+      </section>
+
+      <section id="breathing" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">PRÁCTICA GUIADA</div><h1>Respiración y<br><em>relajación</em></h1><p>Elige una serie según el tiempo y la intensidad que necesites.</p></div>
+        <div id="seriesList" class="series-list"></div>
+      </section>
+
+      <section id="exercise" class="screen">
+        <button class="back-btn" id="exerciseBack">← Series</button>
+        <div id="exerciseContent"></div>
+      </section>
+
+      <section id="settings" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">PREFERENCIAS</div><h1>Configuración</h1><p>Personaliza la apariencia de la aplicación.</p></div>
+        <div class="setting-row"><div><strong>Modo oscuro</strong><small>Reduce el brillo de la interfaz.</small></div><label class="switch"><input type="checkbox" id="themeToggle"><span></span></label></div>
+        <p class="footnote">La preferencia se guarda en este dispositivo.</p>
+      </section>
+
+      <section id="stats" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">SEGUIMIENTO</div><h1>Estadísticas</h1></div>
+        <div class="placeholder"><div class="placeholder-icon">▥</div><h2>En desarrollo</h2><p>Esta sección estará disponible próximamente.</p></div>
+      </section>
+
+      <section id="information" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">CONOCIMIENTO Y AUTOCUIDADO</div><h1>Información</h1><p>Conoce el fundamento de las prácticas disponibles y aprende cuándo pueden ser útiles.</p></div>
+        <article class="info-feature">
+          <div class="info-symbol">◎</div>
+          <div><h2>Aprender para elegir</h2><p>Las herramientas pueden ayudar a manejar momentos puntuales. No reemplazan atención profesional.</p></div>
+        </article>
+        <h2 class="info-section-title">Técnicas de respiración y relajación</h2>
+        <button class="info-topic" id="whyBreathingBtn" aria-expanded="false" aria-controls="infoDetails"><span class="info-topic-icon">◉</span><span><b>¿Por qué funcionan estas técnicas?</b><small>Relación entre respiración, sistema nervioso, atención y tensión corporal.</small></span><span class="arrow">↗</span></button>
+        <div id="infoDetails" class="info-details" hidden></div>
+        <h2 class="info-section-title second-info-title">Herramientas para ansiedad, angustia y sobrecarga académica</h2>
+        <button class="info-topic" id="whyOrientationBtn" aria-expanded="false" aria-controls="orientationInfoDetails"><span class="info-topic-icon">✧</span><span><b>¿Por qué se seleccionaron estas herramientas?</b><small>Fundamento, utilidad esperada, límites y fuentes sanitarias y universitarias.</small></span><span class="arrow">↗</span></button>
+        <div id="orientationInfoDetails" class="info-details" hidden></div>
+        <p class="footnote">Si el malestar es intenso, persistente, empeora o interfiere con tu vida diaria, busca orientación de un profesional o de los servicios de apoyo de tu institución.</p>
+      </section>
+
+      <section id="orientation" class="screen">
+        <button class="back-btn" data-page="home">← Inicio</button>
+        <div class="section-heading"><div class="eyebrow">HERRAMIENTAS DE AUTOCUIDADO</div><h1>Orientación y<br><em>estabilización emocional</em></h1><p>Elige la situación que se parece más a lo que estás viviendo. Son ejercicios breves que puedes realizar por tu cuenta, a tu ritmo.</p></div>
+        <div id="orientationTools" class="orientation-tools"></div>
+        <div class="orientation-safety"><strong>Ten presente:</strong> estas herramientas pueden ayudar a manejar un momento difícil, pero no diagnostican ni sustituyen atención profesional. Si no te ayudan, detente y prueba una opción más sencilla. Si estás en peligro inmediato o piensas hacerte daño, busca ayuda urgente y contacta a una persona o servicio de emergencia.</div>
+      </section>
+      <section id="feelings" class="screen"><button class="back-btn" data-page="home">← Inicio</button><div class="placeholder"><div class="placeholder-icon">♡</div><h2>¿Cómo te sientes?</h2><p>Esta sección se encuentra en desarrollo.</p></div></section>
+      <section id="resources" class="screen"><button class="back-btn" data-page="home">← Inicio</button><div class="placeholder"><div class="placeholder-icon">＋</div><h2>Contactos y recursos de ayuda</h2><p>Esta sección se encuentra en desarrollo.</p></div></section>
+    </main>
+    <footer>VITAL CODE 2.0 <span>·</span> BIENESTAR EN CADA PAUSA</footer>
+  </div>
+  <script src="data/exercises.js"></script>
+  <script src="data/orientation.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
